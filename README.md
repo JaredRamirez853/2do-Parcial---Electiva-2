@@ -48,5 +48,5 @@ ansible-playbook -i inventory.ini playbook.yml
 ## Evidencia
 Agregar aquí una captura de pantalla donde se vea la ejecución exitosa del playbook.
 
-![Ejecución del playbook](capturas/playbook.png)
+![Ejecución del playbook](capturas/image.png)
 
